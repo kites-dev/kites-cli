@@ -1,0 +1,44 @@
+{
+  "name": "kites-cloud",
+  "version": "0.2.0",
+  "description": "Official CLI for kites.cloud - deploy static sites, Docker containers, managed databases, and run security scans from your terminal or CI/CD.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://kites.cloud",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kites-dev/kites-cli.git"
+  },
+  "keywords": [
+    "kites",
+    "kites-cloud",
+    "cloud-hosting",
+    "docker",
+    "deploy",
+    "cli",
+    "paas",
+    "mcp",
+    "devops"
+  ],
+  "bin": {
+    "kites": "./dist/index.js",
+    "kites-cloud": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.2"
+  }
+}
